@@ -32,7 +32,7 @@ Atualmente, atuo como **Estagiário de Engenharia de Software no Grupo OLX**, tr
 
 **Cloud, DevOps & Ferramentas**
 <p align="left">
-  <img alt="AWS" title="AWS (Cloud Practitioner)" width="35px" style="padding-right: 10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/amazonwebservices/amazonwebservices-plain-wordmark.svg" />
+  <img alt="AWS" title="AWS (Cloud Practitioner)" height="32px" src="https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazonwebservices&logoColor=white" />
   <img alt="Docker" title="Docker" width="32px" style="padding-right: 10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-original.svg" />
   <img alt="Git" title="Git" width="32px" style="padding-right: 10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" />
   <img alt="Postman" title="Postman" width="32px" style="padding-right: 10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postman/postman-original.svg" />
